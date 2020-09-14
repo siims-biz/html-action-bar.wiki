@@ -33,4 +33,5 @@ This will get displayed as
 
 ## Supported attributes
 hints: hints='false' will prevent the title attributes from appearing.
+
 title: title='My new title', instead of sourcing title from document.title it will come from the attribute.

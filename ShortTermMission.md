@@ -14,6 +14,7 @@ That will get displayed as
 <nav id='action-bar-nav'><span id='action-bar-title'>Hello Android</span></nav>
 ````
 The **action-bar** supports a few default icons and actions.
+
 `<action-bar id='actionbar' menu='h b t g s i ? o m'></action-bar>`
 This will get displayed as
 ````

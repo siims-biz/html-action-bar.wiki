@@ -35,3 +35,13 @@ This will get displayed as
 hints: hints='false' will prevent the title attributes from appearing.
 
 title: title='My new title', instead of sourcing title from document.title it will come from the attribute.
+
+onclick: TODO
+E.g. `<action-bar id='actionbar' menu='h b t g s i ? o m' title='Hello Webbrowser' hints='false'></action-bar>`
+
+## Overwrite default chars and title
+TODO
+
+## onclick handler for action-bar click / hover events
+TODO
+## Overwrite default chars and title

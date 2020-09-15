@@ -20,9 +20,9 @@ This will get displayed as
 ````
 <nav id='action-bar-nav'>
 <span id='action-bar-home' class='action-bar-item' title='Homepage'>🏠</span>
-<span id='action-bar-settings' class='action-bar-item' title='Backpage'>←</span>
+<span id='action-bar-back' class='action-bar-item' title='Backpage'>🡄</span>
 <span id='action-bar-title' class='action-bar-item action-bar-title'>Hello Android</span>
-<span id='action-bar-glas' class='action-bar-item' title='Search'>🔎</span>
+<span id='action-bar-search' class='action-bar-item' title='Search'>🔎</span>
 <span id='action-bar-settings' class='action-bar-item' title='Settings'>☸</span>
 <span id='action-bar-info' class='action-bar-item' title='Info'>🛈</span>
 <span id='action-bar-help' class='action-bar-item' title='Help'>❔</span>
